@@ -1,0 +1,16 @@
+name: ascii-if-hs
+version: 0.1.0.0
+dependencies:
+  - base >= 4.14 && < 5
+  - scotty
+  - text
+  - containers
+  - bytestring
+  - blaze-html
+  - http-types
+
+executables:
+  ascii-if-hs:
+    main: Main.hs
+    source-dirs: app
+    ghc-options: -Wall

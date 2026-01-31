@@ -1,0 +1,56 @@
+::node id=start
+::art
+   /\
+  /  \
+ /____\
+ |    |
+ |____|
+::endart
+::text
+You arrive at a lonely cabin as dusk falls.
+A faint light flickers behind the curtain.
+::endtext
+::choice Knock on the door -> knock
+::choice Walk into the woods -> woods
+
+::node id=knock
+::text
+You knock once. The light goes out.
+A voice asks, "Who is it?"
+::endtext
+::choice Say your name -> name
+::choice Run -> woods
+
+::node id=woods
+::art
+  &&& &&  & &&
+&& &\/&\|& ()|/ @, &&
+&\/(/&/&||/& /_/)_&/_&
+&() &\/&|()|/&\/ '%" & ()
+&_\_&&_\ |& |&&/&__%_/_& &&
+&&   && & &| &| /& & % ()& /&&
+ ()&_---()&\&\|&&-&&--%---()~
+     &&     \|||\
+             |||
+             |||
+             |||
+       , -=-~  .-^- _
+::endart
+::text
+The woods are thick and quiet. Your steps vanish in the moss.
+::endtext
+::choice Head back -> start
+
+::node id=name
+::text
+"I don't remember," you say.
+The voice sighs, then the door opens.
+::endtext
+::choice Step inside -> inside
+
+::node id=inside
+::text
+Warm light. A table set for two.
+The story ends here, or maybe begins.
+::endtext
+::endnode

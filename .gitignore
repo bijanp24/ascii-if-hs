@@ -1,0 +1,8 @@
+# stack
+.stack-work/
+
+# cabal
+/dist-newstyle/
+
+# os
+.DS_Store
